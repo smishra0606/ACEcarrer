@@ -175,7 +175,7 @@ npm run dev
 
 ## 👥 Project Credits
 
-- **Repository:** [https://github.com/Aman1879/ACE](https://github.com/Aman1879/ACE)
+- **Repository:** [https://github.com/Aman1879/ACE](https://github.com/smishra0606/ACECarrer)
 - **Live App (Netlify):** [https://acecarrer.netlify.app](https://acecarrer.netlify.app)
 - **Backend API (Render):** [https://ace-server-2yme.onrender.com/api](https://ace-server-2yme.onrender.com/api)
-- **Built with ❤️ for learners from Class 3 to College Engineering.**
+- **Built for learners from Class 3 to College Engineering.**
